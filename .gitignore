@@ -1,6 +1,15 @@
-# Mengabaikan folder node_modules di kedua subfolder
-web/node_modules/
-api/node_modules/
+# dependencies
+node_modules/
 
-# Mengabaikan file env/rahasia
-.env
+# build
+homigo-web/.next/
+homigo-api/.dist/
+
+# env
+homigo-web/.env/
+homigo-web/.env.local/
+homigo-api/.env/
+homigo-api/.env.local/
+
+homigo-web/node_modules/ 
+homigo-api/node_modules/
