@@ -1,0 +1,6 @@
+# Mengabaikan folder node_modules di kedua subfolder
+web/node_modules/
+api/node_modules/
+
+# Mengabaikan file env/rahasia
+.env
