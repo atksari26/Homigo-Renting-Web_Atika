@@ -1,15 +1,61 @@
-# dependencies
+# =========================
+# Dependencies
+# =========================
 node_modules/
 
-# build
-homigo-web/.next/
-homigo-api/.dist/
+# =========================
+# Build output
+# =========================
+.next/
+dist/
+build/
+out/
 
-# env
-homigo-web/.env/
-homigo-web/.env.local/
-homigo-api/.env/
-homigo-api/.env.local/
+# =========================
+# Environment variables
+# =========================
+.env
+.env.local
+.env.*.local
 
-homigo-web/node_modules/ 
-homigo-api/node_modules/
+# =========================
+# Logs
+# =========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Prisma
+# =========================
+prisma/dev.db
+prisma/*.db
+prisma/*.db-journal
+
+# =========================
+# Coverage / Test
+# =========================
+coverage/
+playwright-report/
+test-results/
+
+# =========================
+# Cache
+# =========================
+.cache/
+.turbo/
